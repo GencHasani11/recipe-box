@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Recipe Box",
+    "slug": "recipe-box",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.iste252.recipebox"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF3EA",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.iste252.recipebox"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Recipe Box uses your photos so you can add a picture of your own dish to a saved recipe.",
+          "cameraPermission": "Recipe Box uses the camera so you can take a picture of your own dish for a saved recipe.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-status-bar",
+      "expo-image",
+      "expo-font"
+    ],
+    "scheme": "recipebox"
+  }
+}
